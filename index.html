@@ -231,8 +231,7 @@ footer p{max-width:760px;margin:0 auto 12px}
 
 /* prova social */
 .proof{background:linear-gradient(180deg,#fff 0%,var(--lav) 100%);overflow:hidden}
-.proof-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:34px}
-@media(max-width:600px){.proof-grid{grid-template-columns:1fr}}
+.proof-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:34px}
 .proof-card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(35,31,62,.1);border:1px solid var(--lav2);transition:transform .3s ease,box-shadow .3s ease}
 .proof-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(35,31,62,.18)}
 .proof-card img{width:100%;height:auto;display:block}
@@ -422,41 +421,36 @@ footer p{max-width:760px;margin:0 auto 12px}
     <p class="lead">Veja quem já baixou e está usando no dia a dia</p>
 
     <div class="proof-grid">
+      <!-- PRINT 1 — troque o src pela imagem real (ex: img/proof-1.webp) -->
       <div class="proof-card rv">
-        <img src="img/1.webp" alt="Print de compra confirmada no WhatsApp" loading="lazy" decoding="async" width="360" height="640">
+        <div class="proof-ph">📱 Adicione o print aqui<br><small>img/proof-1.webp</small></div>
         <div class="pc-body">
           <div class="pc-name">Compra confirmada</div>
-          <div class="pc-label">Entrega via WhatsApp · Pix</div>
+          <div class="pc-label">Plano Completo · via Pix</div>
         </div>
       </div>
 
+      <!-- PRINT 2 -->
       <div class="proof-card rv">
-        <img src="img/2.webp" alt="Print de compra confirmada no WhatsApp" loading="lazy" decoding="async" width="360" height="640">
+        <div class="proof-ph">📱 Adicione o print aqui<br><small>img/proof-2.webp</small></div>
         <div class="pc-body">
           <div class="pc-name">Compra confirmada</div>
-          <div class="pc-label">Entrega via WhatsApp · Pix</div>
+          <div class="pc-label">Plano Completo · via Pix</div>
         </div>
       </div>
 
+      <!-- PRINT 3 -->
       <div class="proof-card rv">
-        <img src="img/3.webp" alt="Print de compra confirmada no WhatsApp" loading="lazy" decoding="async" width="360" height="640">
+        <div class="proof-ph">📱 Adicione o print aqui<br><small>img/proof-3.webp</small></div>
         <div class="pc-body">
           <div class="pc-name">Compra confirmada</div>
-          <div class="pc-label">Entrega via WhatsApp · Pix</div>
-        </div>
-      </div>
-
-      <div class="proof-card rv">
-        <img src="img/4.webp" alt="Print de compra confirmada no WhatsApp" loading="lazy" decoding="async" width="360" height="640">
-        <div class="pc-body">
-          <div class="pc-name">Compra confirmada</div>
-          <div class="pc-label">Entrega via WhatsApp · Pix</div>
+          <div class="pc-label">Plano Básico · via Pix</div>
         </div>
       </div>
     </div>
 
     <div class="proof-counter rv">
-      <div class="pc-stat"><strong>+10</strong><span>fichas vendidas</span></div>
+      <div class="pc-stat"><strong>+1.587</strong><span>fichas vendidas</span></div>
       <div class="pc-stat"><strong>100%</strong><span>entrega imediata</span></div>
       <div class="pc-stat"><strong>15 dias</strong><span>de garantia</span></div>
     </div>
